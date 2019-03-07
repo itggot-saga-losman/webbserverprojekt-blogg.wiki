@@ -9,7 +9,7 @@ Nästa gång så ska jag fixa ett login system som loggar in- och skapar nya anv
 
 # Inloggningssystem
 _21/02/2019_
-## Vad gjorde jag?
+### Vad gjorde jag?
 Idag skapade jag ett inloggningssystem. Jag gjorde så att användare; kunde logga in beroende på användarnamn och lösenord, kunde skapa ett konto, inte kunde skapa ett konto som hade samma användarnamn som ett som redan finns.
 
 ### Problem
