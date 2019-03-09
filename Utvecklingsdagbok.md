@@ -26,5 +26,21 @@ _28/02/2019_
 # Blogposts
 _07/03/2019_
 ### Vad gjorde jag?
-Idag fixade jag sessions samt såg till så att användarens "bloggposter" visades under dess profil.
+Idag fixade jag sessions samt såg till så att användarens "bloggposter" visades under dess profil. Jag fixade så att användaren kunde skapa nya poster och så började jag med att skapa en "delete"-funktion som raderade posten.
 
+### Problem
+Jag visste inte hur jag skulle skicka en variabel från slimfilen till min POST-route i app.rb. Jag frågade en kompis och han hjälpte mig. 
+
+### Vad ska jag göra nästa gång?
+Jag skall skapa en funktion som kan redigera posterna.
+
+#Redigering av poster
+_08/03/2019_
+### Vad gjorde jag?
+Idag fixade jag en funktion som tillät användaren att redigera poster.
+
+### Problem
+Jag hade en "if-sats" där id:t för posten skulle vara samma som id:t för posten vars "edit-knapp" hade blivit tryckt. Jag viste att båda värden var samma men förstod inte varför jag inte kom in i if-satsen. Det visade sig att det ena Id.t var en string och den andra en variabel vilket gjorde så att satsen inte erkände att de var likadana.
+
+### Vad ska jag göra nästa gång?
+Nästa gång så ska jag se till så att man kan se andra användares inlägg utan att man kan interagera med dem.
