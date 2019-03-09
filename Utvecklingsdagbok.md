@@ -34,7 +34,7 @@ Jag visste inte hur jag skulle skicka en variabel från slimfilen till min POST-
 ### Vad ska jag göra nästa gång?
 Jag skall skapa en funktion som kan redigera posterna.
 
-#Redigering av poster
+# Redigering av poster
 _08/03/2019_
 ### Vad gjorde jag?
 Idag fixade jag en funktion som tillät användaren att redigera poster.
