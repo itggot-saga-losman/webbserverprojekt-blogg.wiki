@@ -56,7 +56,7 @@ Jag hade inte många problem med detta, jag har fortfarande problem med sessions
 ### Vad ska jag göra nästa gång?
 Nästa gång så ska jag försöka fixa så att man kan redigera sin profil.
 
-# Andra användares inlägg
+# Profilbild
 _15/03/2019_
 ### Vad gjorde jag?
 Jag fixade så att man kunde se en profilbild på en användares profil. Jag hjälpte även några vänner med annat vilket gjorde så att jag inte var så produktiv under denna lektionen.
