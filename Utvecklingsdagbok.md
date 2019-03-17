@@ -68,4 +68,5 @@ Jag hade problem med att länka till bilder eftesom jag inte hade någon "public
 Nästa gång så ska jag göra det jag skulle ha gjort denna lektionen. Jag ska fixa profilredigering.
 
 # Sista inlägget
+Blev tyvärr inte helt klar med min sida.
 
