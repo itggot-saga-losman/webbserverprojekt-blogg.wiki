@@ -66,3 +66,6 @@ Jag hade problem med att länka till bilder eftesom jag inte hade någon "public
 
 ### Vad ska jag göra nästa gång?
 Nästa gång så ska jag göra det jag skulle ha gjort denna lektionen. Jag ska fixa profilredigering.
+
+# Sista inlägget
+
