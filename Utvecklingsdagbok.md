@@ -59,10 +59,10 @@ Nästa gång så ska jag försöka fixa så att man kan redigera sin profil.
 # Profilbild
 _15/03/2019_
 ### Vad gjorde jag?
-Jag fixade så att man kunde se en profilbild på en användares profil. Jag hjälpte även några vänner med annat vilket gjorde så att jag inte var så produktiv under denna lektionen.
- 
+Jag fixade så att man kunde se en profilbild på en användares profil samt kryptering av lösenord vid skapandet av en användare. Jag hjälpte även några vänner med annat vilket gjorde så att jag inte var så produktiv under denna lektionen.
+
 ### Problem
-Jag hade problem med att länka till bilder eftesom jag inte hade någon "public"- mapp, jag fick hjälp av David och fixade detta.
+Jag hade problem med att länka till bilder eftesom jag inte hade någon "public"- mapp, jag fick hjälp av David och fixade detta. Jag hade också problem med krypteringen då jag inte var med på den lektionen. Fick hjälp av en kompis.
 
 ### Vad ska jag göra nästa gång?
 Nästa gång så ska jag göra det jag skulle ha gjort denna lektionen. Jag ska fixa profilredigering.
